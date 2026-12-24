@@ -6,9 +6,9 @@ import gzip
 from openai import OpenAI
 
 # ================= 1. 配置密钥 =================
-DEEPSEEK_API_KEY = "sk-key"  # 换成你自己的
-QWEATHER_KEY = "和风天气key"
-QWEATHER_HOST = "和风天气API_HOST"
+DEEPSEEK_API_KEY = st.secrets["DEEPSEEK_API_KEY"]
+QWEATHER_KEY = st.secrets["QWEATHER_KEY"]
+QWEATHER_HOST = st.secrets["QWEATHER_HOST"]
 
 client = OpenAI(api_key=DEEPSEEK_API_KEY, base_url="https://api.deepseek.com")
 
